@@ -15,13 +15,14 @@ The folders and code files are ordered according to the execution steps.
      -  📄 metrics_df_long.csv`                      `← Evaluation metrics of each network, long format
      -  📄 metrics_multi_df_long.csv`                `← Evaluation metrics of each network with multiple models, long format
      -  📄 metrics_type_df_long.csv`                 `← Evaluation metrics of each network with varying group, long format
-     -  📄 metrics_fractions_df_long.csv`            `← Evaluation metrics of each network with multiple fractions, long format
+     -  📄 compare_other_models_metrics_df.csv`            `← Results of different predictive models
      -  📄 network_lvl_features.csv`                 `← Features (network level only) for EDA
      -  📄 pr_df.csv`                                `← Results of precision-recall curve
      -  📄 roc_df.csv`                               `← Results of roc curve
+     -  📄 auc_df.csv`                               `← AUC values of roc and pr curves
      -  📄 test_data.csv`                            `← Test set(link ids in test set) with metadata
-     -  📄 test_networks.csv`                        `← Networks composing the test set
-     -  📄 train_networks.csv`                       `← Networks composing the train set
+     -  📄 bounds_summary_df.csv`                 `← Results of theoretical bounds of each metric
+     -  📄 pca_df.csv`                            `← PCA components of network-level features
      
    - 📁 **final**`                     `**←** Contains the final figures and table, mainly the output of results_figs
      -  📄 communities.pdf`                        `← Distributions of performance measures - by community
