@@ -1,1 +1,1 @@
-Welcome to the eco_link_prediction wiki!
+This wiki and repository accompany the paper "Cross-community link prediction in ecological networks"
