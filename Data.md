@@ -1,3 +1,9 @@
+# Raw
+
+
+
+# Processed
+
 /results/ directory is described by the following files tree.
 The folders and code files are ordered according to the execution steps.
 
