@@ -16,6 +16,12 @@ Raw data were taken from Brimacombe, C. (2023, March 30). Shortcomings of using 
             - 📄 subsamples_edge_lists.csv` `← sub-sampled networks (inc original networks)
             - 📄 subsamples_metadata.csv` `← sub-sampled networks metadata
 
+#### features_py.csv & features_R.csv
+fields:
+ - link_ID - Auto generated ID of link (existing an non-existing)
+
+Other fields are the features themselves, where they differ between the two files as different features are computed by two different scripts, a python script and a R script.
+
 #### subsamples_metadata.csv
 fields:
 - subsample_ID - Auto generated ID of a sampled network
@@ -88,3 +94,16 @@ The folders and code files are ordered according to the execution steps.
 
 
 common fields in csvs:
+- link_ID - Auto generated ID of link (existing an non-existing)
+- community - Ecological community (Plant-Pollinator, Plant-Seed Dispersers, etc..)
+- name - Name of the network
+- fold - number of the cv fold the instance are from (usually between 1-5 or 1-3)
+- model - name of the ML model used
+- y_proba - probability of link of the instance, given by the model
+- metric - name of the evaluation metric used
+- feature - name of the feature
+- importance - importance value of the feature
+- SBM_Prob - probability of link of the instance, given by SBM model
+- C_Prob - probability of link of the instance, given by connectance model
+- type_train - links of which communities are forming the train data
+- type_test - links of which communities are forming the test data
