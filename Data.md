@@ -27,6 +27,7 @@ fields:
 - ~repetition~ - Deprecated
 
 #### subsamples_edge_lists.csv
+fields:
  - link_ID - Auto generated ID of link (existing an non-existing)
  - subsample_ID - Auto generated ID of a sampled network
  - higher_level - Name of species of the higher trophic level
@@ -34,7 +35,6 @@ fields:
  - weight - weight of the link, but currently not used so it is converted to binary so 1.0 
  - class - link (1), non-links(0), and subsampled-links(-1) which are converted to 1 or 0 depending on the step (0 for feature extraction, 1 in test set..)
 
-#### 
 
 ### Results data
 
@@ -85,3 +85,6 @@ The folders and code files are ordered according to the execution steps.
      -  📄 SI_sensitivity`                           `← Comparing performance for different fraction of removed linked
      -  📄 SI_sensitivity_com`                      `← Comparing performance for different fraction of removed linked, for each community
      -  📄 SI_tradeoff.pdf`                          `← The precision-recall tradeoff as a function of classification threshold
+
+
+common fields in csvs:
