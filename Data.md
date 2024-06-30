@@ -106,6 +106,7 @@ common fields in csvs:
 | fold        | Number of the CV fold the instance are from (usually between 1-5 or 1-3)                         |
 | model       | Name of the ML model used                                                                        |
 | y_proba     | Probability of link of the instance, given by the model                                          |
+| y_true      | True class of the instance                                                                       |
 | metric      | Name of the evaluation metric used                                                               |
 | feature     | Name of the feature                                                                              |
 | importance  | Importance value of the feature                                                                  |
