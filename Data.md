@@ -61,6 +61,8 @@ The folders and code files are ordered according to the execution steps.
      - 📄 results_models.csv              ← `Contains results from different ML models`
      - 📄 results_other_models.csv        ← `Contains results from different predictive models`
      - 📄 feature_importance.csv          ← `Feature importances of all ML models`
+     - 📄 params_models.csv          ← `Parameters space and best parameters selected for each model`
+     - 📄 results_ML_by_single_networks.csv          ← `Results for ML transductive model`
    - 📁 **intermediate**                   ← `Contains intermediate processed files, mainly the output of results_preprocess.Rmd`
      - 📄 df_pred_heatmap.csv             ← `Result of a specific network in the test set, intended for demonstration figure.`
      - 📄 metrics_df_long.csv             ← `Evaluation metrics of each network, long format`
@@ -73,29 +75,38 @@ The folders and code files are ordered according to the execution steps.
      - 📄 auc_df.csv                      ← `AUC values of roc and pr curves`
      - 📄 test_data.csv                   ← `Test set (link ids in test set) with metadata`
      - 📄 bounds_summary_df.csv           ← `Results of theoretical bounds of each metric`
+     - 📄 bounds_summary_df_transductive.csv           ← `Results of theoretical bounds of each metric (ML transductive model)`
      - 📄 pca_df.csv                      ← `PCA components of network-level features`
    - 📁 **final**                          ← `Contains the final figures and tables, mainly the output of results_figs`
      - 📄 communities.pdf                 ← `Distributions of performance measures - by community`
      - 📄 eval_all.pdf                    ← `Distributions of performance measures`
-     - 📄 features.csv                    ← `Information about each feature`
+  V   - 📄 features.csv                    ← `Information about each feature`
      - 📄 importance_pres.pdf             ← `Feature importance for tested ML model (RandomForest)`
      - 📄 kruskal_wallis.csv              ← `Results of Kruskal Wallis test, comparing metrics of different communities`
      - 📄 mann_whitney.csv                ← `Results of Mann-Whitney U Tests comparing the distributions of some metrics for various training and test combinations`
      - 📄 networks_table.csv              ← `Information (source) about each network`
      - 📄 networks_summary_properties.csv ← `Summary of network properties`
-     - 📄 predictions.pdf                 ← `Link prediction example for a host-parasite network`
+  V   - 📄 SI_predictions.pdf                 ← `Link prediction example for a host-parasite network`
      - 📄 ROC.pdf                         ← `ROC curve + PR curve`
      - 📄 split_set.pdf                   ← `Link prediction within and between community types`
      - 📄 SI_community.pdf                ← `Distribution of link probabilities across different ecological communities`
      - 📄 ~~SI_complete~~                 ← `Comparing learning from complete vs subsampled networks`
      - 📄 SI_features_hist.pdf            ← `Histogram of selected network properties`
      - 📄 SI_importance.pdf               ← `Feature importance for all tested ML models`
-     - 📄 SI_models.pdf                   ← `ML models performance comparison, multiple evaluation metrics`
-     - 📄 SI_probabilities.pdf            ← `Distribution of link probabilities obtained from the model`
+   V  - 📄 SI_models.pdf                   ← `ML models performance comparison, multiple evaluation metrics`
+   V  - 📄 SI_probabilities.pdf            ← `Distribution of link probabilities obtained from the model`
      - 📄 SI_sensitivity                  ← `Comparing performance for different fraction of removed links`
      - 📄 SI_sensitivity_com              ← `Comparing performance for different fraction of removed links, for each community`
      - 📄 SI_tradeoff.pdf                 ← `The precision-recall tradeoff as a function of classification threshold`
 
+   V  - 📄 ILP_vs_TLP_community.pdf                 ← `Comparing inductive and transductive models, multiple evaluation metrics`
+  V   - 📄 SI_probabilities_community.pdf                 ← `Density plot of link probabilities, for each community, by class `
+     - 📄 XXXXX.pdf                 ← `XXXXXXX`
+     - 📄 XXXXX.pdf                 ← `XXXXXXX`
+     - 📄 XXXXX.pdf                 ← `XXXXXXX`
+     - 📄 XXXXX.pdf                 ← `XXXXXXX`
+     - 📄 XXXXX.pdf                 ← `XXXXXXX`
+     - 📄 XXXXX.pdf                 ← `XXXXXXX`
 
 common fields in csvs:
 | Field       | Description                                                                                      |
