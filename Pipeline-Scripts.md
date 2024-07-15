@@ -1,22 +1,30 @@
-### data_preprocess.py
-Loading networks, generating sub-samples, exporting all to uniform dataset.
+### `data_preprocess.ipynb`
+This notebook is responsible for loading network data, generating subsamples, and exporting them into a uniform dataset format.
 
-Datasets are saved in /data/processed/networks:
-subsamples_edge_lists.csv
-subsamples_metadata.csv
+**Output location:** `/data/processed/networks`
+- `subsamples_edge_lists.csv`
+- `subsamples_metadata.csv`
 
-### topology_features.py + topology_features.R
-Extract topological features for each network (and subsample) from previous step.
+### `topology_features.py` & `topology_features.R`
+These scripts extract topological features from each network and its subsamples, as prepared in the `data_preprocess.ipynb` notebook.
 
-results are saved in /data/processed/features:
-features_R.csv
-features_py.csv
+**Output location:** `/data/processed/features`
+- `features_R.csv`
+- `features_py.csv`
 
-### results.py
-Running predictive models needed for the paper and exporting the results to /results/ for further processing with R.
+### `run_other_models.R`
+This script runs various other predictive models (such as SBM) for comparative analysis.
 
-### results_preprocessing.Rmd
-Loading results from previous step and generating minimalistic datasets, so each plot/table will have its own dataset.
+**Output location:** `/results/raw/`
+- `other_models.csv`
 
-### results_figs.Rmd
-Takes the processed results from last step and generate plots for the paper.
+### `run_predictions.ipynb`
+This notebook executes the predictive models specified for the research paper and exports the results for further analysis with R.
+
+**Output location:** `/results/`
+reduced
+### `results_preprocessing.Rmd`
+This R Markdown file processes the results from `run_predictions.ipynb`, creating smaller lighter datasets for plots and tables for easier handling and collaboration. 
+
+### `results_figs.Rmd`
+This R Markdown file uses the processed results to generate visualizations for the paper.
