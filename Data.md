@@ -2,7 +2,7 @@
 
 Raw data were taken from Brimacombe, C. (2023, March 30). Shortcomings of using freely available open species interaction networks produced by different publications. https://doi.org/10.17605/OSF.IO/MY9TV
 <br><br>
-The files goes to data/raw/networks
+The files goes to data/raw/networks.
 
 # Processed
 
