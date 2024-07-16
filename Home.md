@@ -1,1 +1,2 @@
-This wiki and repository accompany the paper "Cross-community link prediction in ecological networks"
+This wiki and repository accompany the paper "Inductive link prediction boosts data availability and enables
+cross-community link prediction in ecological networks"
