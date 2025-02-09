@@ -59,7 +59,7 @@ The folders and code files are ordered according to the execution steps.
 
 - 📁 **results**
    - 📄 results_preprocess.Rmd             ← `Loading and processing the results data, so each figure will have its own prepared dataset.`
-   - 📄 results_figs.Rmd                   ← `Loading the output of results_preprocess.Rmd and generating figures`
+   - 📄 results.R                          ← `Loading the output of results_preprocess.Rmd and generating figures`
    - 📁 **raw**                            ← `Contains the "raw" results, which are mainly the output of the ML pipeline`
      - 📄 results_domains.csv             ← `Contains results from a ML model trained and tested on varying groups (network domains/communities) combinations to assess cross-group generalization.`
      - 📄 results_models.csv              ← `Contains results from different ML models`
