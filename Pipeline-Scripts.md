@@ -26,5 +26,5 @@ reduced
 ### `results_preprocessing.Rmd`
 This R Markdown file processes the results from `run_predictions.ipynb`, creating smaller lighter datasets for plots and tables for easier handling and collaboration. 
 
-### `results_figs.Rmd`
+### `results.R`
 This R Markdown file uses the processed results to generate visualizations for the paper.
