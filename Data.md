@@ -61,26 +61,33 @@ The folders and code files are ordered according to the execution steps.
    - 📄 results_preprocess.Rmd             ← `Loading and processing the results data, so each figure will have its own prepared dataset.`
    - 📄 results.R                          ← `Loading the output of results_preprocess.Rmd and generating figures`
    - 📁 **raw**                            ← `Contains the "raw" results, which are mainly the output of the ML pipeline`
-     - 📄 results_domains.csv             ← `Contains results from a ML model trained and tested on varying groups (network domains/communities) combinations to assess cross-group generalization.`
-     - 📄 results_models.csv              ← `Contains results from different ML models`
-     - 📄 results_other_models.csv        ← `Contains results from different predictive models`
      - 📄 feature_importance.csv          ← `Feature importances of all ML models`
+     - 📄 other_models.csv        ← `Contains results from different predictive models`
      - 📄 params_models.csv          ← `Parameters space and best parameters selected for each model`
-     - 📄 results_ML_by_single_networks.csv          ← `Results for ML transductive model`
+     - 📄 results_domains.csv             ← `Contains results from a ML model trained and tested on varying groups (network domains/communities) combinations to assess cross-group generalization.`
+     - 📄 results_filtered_networks.csv              ← `Anaysis of networks that were filtered out from dataset`
+     - 📄 results_models.csv              ← `Contains results from different ML models`
+     - 📄 results_sensitivity.csv          ← `Results for sensitivity analysis (testing different link removal thresholds)`
+     - 📄 results_transductiveML.csv          ← `Results for ML transductive model`
    - 📁 **intermediate**                   ← `Contains intermediate processed files, mainly the output of results_preprocess.Rmd`
+     - 📄 auc_df.csv                      ← `AUC values of roc and pr curves`
+     - 📄 bounds_summary_df.csv           ← `Results of theoretical bounds of each metric`
+     - 📄 bounds_summary_df_transductive.csv           ← `Results of theoretical bounds of each metric (ML transductive model)`
+     - 📄 case_study.csv           ← `Results of study case`
+     - 📄 compare_other_models_metrics_df.csv ← `Results of different predictive models`
      - 📄 df_pred_heatmap.csv             ← `Result of a specific network in the test set, intended for demonstration figure.`
      - 📄 metrics_df_long.csv             ← `Evaluation metrics of each network, long format`
      - 📄 metrics_multi_df_long.csv       ← `Evaluation metrics of each network with multiple models, long format`
      - 📄 metrics_type_df_long.csv        ← `Evaluation metrics of each network with varying group, long format`
-     - 📄 compare_other_models_metrics_df.csv ← `Results of different predictive models`
      - 📄 network_lvl_features.csv        ← `Features (network level only) for EDA`
      - 📄 pr_df.csv                       ← `Results of precision-recall curve`
-     - 📄 roc_df.csv                      ← `Results of roc curve`
-     - 📄 auc_df.csv                      ← `AUC values of roc and pr curves`
-     - 📄 test_data.csv                   ← `Test set (link ids in test set) with metadata`
-     - 📄 bounds_summary_df.csv           ← `Results of theoretical bounds of each metric`
-     - 📄 bounds_summary_df_transductive.csv           ← `Results of theoretical bounds of each metric (ML transductive model)`
      - 📄 pca_df.csv                      ← `PCA components of network-level features`
+     - 📄 roc_df.csv                      ← `Results of roc curve`
+     - 📄 results_filtered_networks.csv              ← `Anaysis of networks that were filtered out from dataset`
+     - 📄 test_data.csv                   ← `Test set (link ids in test set) with metadata`
+     - 📄 network_lvl_df.csv                      ← `Network level features summery`
+     - 📄 node_lvl_df.csv                      ← `Node level features summery`
+     - 📄 link_lvl_df.csv                      ← `Link level features summery`
    - 📁 **final**                          ← `Contains the final figures and tables, mainly the output of results_figs`
      - 📄 ILP_vs_TLP.pdf                 ← `Comparing inductive and transductive models, multiple evaluation metrics`
      - 📄 roc_curve.pdf                         ← `ROC curve`
@@ -110,6 +117,7 @@ The folders and code files are ordered according to the execution steps.
      - 📄 SI_community.pdf                ← `Distribution of link probabilities across different ecological communities`
      - 📄 SI_features_hist.pdf            ← `Histogram of selected network properties`
      - 📄 SI_features_hist_all_nets.pdf            ← `Histogram of selected network properties, across networks`
+   - 📁 **case_study**                          ← `Contains the results of case study`
 
 common fields in csvs:
 | Field       | Description                                                                                      |
